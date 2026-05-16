@@ -24,7 +24,7 @@ export default function Projects() {
           <SectionHeader
             eyebrow="Portfolio"
             title="Selected projects"
-            subtitle="Project cards are editable from one file. Add your GitHub links, demo links and screenshots later."
+            subtitle="A selection of personal, university and technical projects showcasing my work across full-stack development, embedded-style systems, real-time data, AI, cloud deployment and interactive web applications."
           />
 
           <div className="mt-8 flex flex-wrap justify-center gap-3">

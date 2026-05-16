@@ -7,7 +7,7 @@ export default function Certifications() {
   return (
     <section id="certifications" className="section-padding bg-white/[0.02] py-24">
       <div className="max-page flex flex-col items-center text-center">
-        <SectionHeader eyebrow="Credentials" title="Certifications" subtitle="Add certificate links later and the buttons will automatically show." />
+        <SectionHeader eyebrow="Credentials" title="Certifications" subtitle="Professional certifications and continuous learning across Agile delivery, full-stack software development, cloud-native engineering, DevOps and applied artificial intelligence." />
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {certifications.map((cert) => (
             <article key={cert.title} className="glass card-hover rounded-3xl p-7">

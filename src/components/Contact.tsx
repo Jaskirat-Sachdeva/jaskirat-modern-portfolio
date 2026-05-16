@@ -69,8 +69,8 @@ export default function Contact() {
         <div>
           <SectionHeader
             eyebrow="Contact"
-            title="Let’s build something useful."
-            subtitle="Use the form once EmailJS is configured, or link directly through your email, LinkedIn and GitHub."
+            title="Let’s Connect!"
+            subtitle="I’m always open to discussing software engineering opportunities, technical projects, collaborations or anything related to embedded systems, AI and modern software development."
           />
 
           <div className="flex flex-wrap gap-3">

@@ -6,7 +6,7 @@ export default function Experience() {
   return (
     <section id="experience" className="section-padding bg-white/[0.02] py-24">
       <div className="max-page flex flex-col items-center text-center">
-        <SectionHeader eyebrow="Experience" title="Work experience" subtitle="A clean timeline of my current and previous roles." />
+        <SectionHeader eyebrow="Experience" title="Work experience" subtitle="A snapshot of my professional experience across embedded defence software, Agile delivery, CI/CD, web development and digital transformation." />
         <div className="relative space-y-6 before:absolute before:left-4 before:top-2 before:h-full before:w-px before:bg-white/10 lg:before:left-1/2">
           {experiences.map((exp, index) => (
             <article key={`${exp.company}-${index}`} className={`relative grid gap-6 lg:grid-cols-2 ${index % 2 === 0 ? "" : "lg:[&>div]:col-start-2"}`}>

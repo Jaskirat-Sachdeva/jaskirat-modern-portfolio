@@ -15,7 +15,7 @@ export default function About() {
           <div className="glass rounded-3xl p-8 card-hover">
             <h3 className="text-2xl font-black text-white">What I focus on</h3>
             <p className="mt-4 leading-8 text-slate-300">
-              I like projects that combine strong engineering fundamentals with polished user-facing delivery: embedded systems, tools, dashboards, protocol parsing and AI-assisted workflows.
+              I focus on building reliable, maintainable software that connects strong engineering principles with real user value. I’m especially interested in embedded systems, real-time data, telemetry, developer tools, interactive dashboards, protocol parsing, automation and AI-assisted workflows. I enjoy working on projects where performance, clarity, testing and clean architecture matter just as much as the final user experience.
             </p>
           </div>
 
